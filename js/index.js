@@ -14,7 +14,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
     window.signfunction = function signfunction() {
         
-     /*   var nameRegex = /^[A-Za-z]+$/;
+        var nameRegex = /^[A-Za-z]+$/;
         var emailRegex = /^[A-Za-z0-9._%+-]+@(gmail|yahoo)\.com$/i; 
         var passwordRegex = /^(?=.*[A-Z])(?=.*\d{3})(?=.*[%$!#@])[A-Za-z\d%$!#@]{8,}$/;
 
@@ -34,7 +34,7 @@ document.addEventListener('DOMContentLoaded', function() {
         if (!passwordRegex.test(passInput)) {
             document.getElementById("popo").innerHTML = "Password must be at least 8 characters long, contain at least 3 digits, include special characters %$!#@, and start with a capital letter";
             return;
-        }*/
+        }
             var nameInput = document.getElementById("person").value;
             var emailInput = document.getElementById("email").value;
             var passInput = document.getElementById("pass").value;
